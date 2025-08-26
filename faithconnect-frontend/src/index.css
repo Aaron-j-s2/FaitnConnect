@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import 'flowbite';
+@import 'react-datepicker/dist/react-datepicker.css';
+
+
+body {
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "Yesteryear", cursive;
+}
+
+.purple-text {
+  background: linear-gradient(135deg, #8000ff, #972da0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h4{
+  font-family: 'Playfair Display', serif;
+}
+
+
+h5{
+  font-family: "DM Serif Text", serif;
+}
+
